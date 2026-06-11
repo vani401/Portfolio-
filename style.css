@@ -1,0 +1,224 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background-color:#f8f9fa;
+    line-height:1.6;
+}
+
+.navbar-brand{
+    font-size:1.5rem;
+    letter-spacing:1px;
+}
+
+.nav-link{
+    margin-left:10px;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#ffc107 !important;
+}
+
+.nav-link.active{
+    color:#ffc107 !important;
+}
+
+
+
+.hero-section{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background:#c9abff;
+    color:white;
+    padding-top:80px;
+}
+
+.profile-img{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    object-fit:cover;
+    border:8px solid white;
+    box-shadow:0 0 25px rgba(255,255,255,0.3);
+}
+
+.hero-section h1{
+    font-weight:700;
+}
+
+.hero-section p{
+    font-size:18px;
+}
+
+
+
+.section-title{
+    color:#0d6efd;
+    font-weight:bold;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+
+.card{
+    border:none;
+    transition:0.4s;
+    border-radius:15px;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card-body{
+    padding:25px;
+}
+
+
+
+.list-group-item{
+    border:none;
+    padding:12px;
+}
+
+
+.progress{
+    height:28px;
+    border-radius:20px;
+}
+
+.progress-bar{
+    font-weight:bold;
+    font-size:14px;
+}
+
+.skill-card{
+    cursor:pointer;
+}
+
+.skill-card i{
+    transition:0.4s;
+}
+
+.skill-card:hover i{
+    transform:scale(1.2);
+}
+
+
+
+.card-img-top{
+    height:200px;
+    object-fit:cover;
+}
+
+.card-title{
+    font-weight:600;
+}
+
+
+.display-3{
+    font-size:4rem;
+}
+
+
+form input,
+form textarea{
+    border-radius:10px !important;
+}
+
+form input:focus,
+form textarea:focus{
+    box-shadow:none;
+    border:2px solid #0d6efd;
+}
+
+.btn{
+    border-radius:8px;
+}
+
+
+.card a{
+    color:black;
+    transition:0.3s;
+}
+
+.card a:hover{
+    color:#0d6efd;
+}
+
+
+
+.modal-content{
+    border-radius:15px;
+}
+
+
+
+footer{
+    background:#212529;
+    color:white;
+    text-align:center;
+    padding:20px;
+   
+}
+
+footer p{
+    margin:0;
+}
+
+
+
+@media(max-width:992px){
+
+    .hero-section{
+        text-align:center;
+        padding:100px 20px;
+    }
+
+    .profile-img{
+        width:220px;
+        height:220px;
+        margin-bottom:30px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .profile-img{
+        width:180px;
+        height:180px;
+    }
+
+    .hero-section h1{
+        font-size:2rem;
+    }
+
+    .hero-section h3{
+        font-size:1.3rem;
+    }
+
+    .section-title{
+        font-size:1.8rem;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .hero-section{
+        padding-top:120px;
+    }
+
+    .card{
+        margin-bottom:20px;
+    }
+
+}
